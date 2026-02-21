@@ -1,0 +1,41 @@
+﻿.wrapper {
+  margin-top: var(--space-4);
+}
+
+.label {
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-2);
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.pill {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-primary);
+  padding: 8px 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.65rem;
+  cursor: pointer;
+  transition: transform 150ms ease, border-color 150ms ease;
+  white-space: nowrap;
+}
+
+.pillActive {
+  background: var(--text-primary);
+  color: var(--background);
+  border-color: var(--border-active);
+}
+
+.pill:active {
+  transform: scale(0.97);
+}

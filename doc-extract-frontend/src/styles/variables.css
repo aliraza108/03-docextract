@@ -1,0 +1,29 @@
+﻿:root {
+  --background: #000000;
+  --surface: #0f0f0f;
+  --surface-raised: #1a1a1a;
+  --border: #2a2a2a;
+  --border-active: #ffffff;
+  --text-primary: #ffffff;
+  --text-secondary: #999999;
+  --text-muted: #555555;
+  --accent: #ffffff;
+  --success: #e8e8e8;
+  --error: #666666;
+  --json-key: #ffffff;
+  --json-string: #cccccc;
+  --json-number: #aaaaaa;
+  --json-null: #555555;
+  --json-boolean: #888888;
+  --font-display: 'DM Serif Display', serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --max-width: 1100px;
+  --radius: 4px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+  --space-7: 80px;
+}

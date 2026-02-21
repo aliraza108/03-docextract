@@ -1,0 +1,200 @@
+﻿.panel {
+  margin-top: var(--space-5);
+  border: 1px solid var(--border);
+  padding: var(--space-4);
+  background: var(--surface);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: var(--space-4);
+}
+
+.left,
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.header {
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-2);
+}
+
+.badgeRow {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.typeBadge {
+  background: var(--text-primary);
+  color: var(--background);
+  padding: 6px 12px;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.confidenceBadge {
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  animation: fadeInBadge 0.6s ease;
+}
+
+.high {
+  color: var(--text-primary);
+}
+
+.medium {
+  color: var(--text-secondary);
+}
+
+.low {
+  color: var(--text-muted);
+}
+
+.jsonBlock {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: var(--space-3);
+  max-height: 600px;
+  overflow: hidden;
+  position: relative;
+}
+
+.jsonToolbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: var(--space-2);
+}
+
+.copyButton {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-primary);
+  padding: 4px 10px;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 150ms ease, background 200ms ease, color 200ms ease;
+}
+
+.copyButton:active {
+  transform: scale(0.97);
+}
+
+.copyFlash {
+  background: var(--text-primary);
+  color: var(--background);
+  animation: copyFlash 0.2s ease;
+}
+
+.jsonOutput {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  overflow-y: auto;
+  max-height: 520px;
+  font-family: var(--font-mono);
+  white-space: pre;
+}
+
+.downloadButton {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-primary);
+  padding: 10px 14px;
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  cursor: pointer;
+  width: 100%;
+  transition: transform 150ms ease;
+}
+
+.downloadButton:active {
+  transform: scale(0.98);
+}
+
+.infoItem {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+}
+
+.previewBox {
+  border: 1px solid var(--border);
+  background: var(--background);
+  padding: var(--space-2);
+  font-size: 0.75rem;
+  max-height: 140px;
+  overflow-y: auto;
+  color: var(--text-secondary);
+}
+
+.notes {
+  border: 1px solid var(--border);
+  background: var(--background);
+  padding: var(--space-2);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  min-height: 120px;
+}
+
+.newButton {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-primary);
+  padding: 12px 16px;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: auto;
+  width: 100%;
+  transition: transform 150ms ease;
+}
+
+.newButton:active {
+  transform: scale(0.98);
+}
+
+@keyframes copyFlash {
+  0% {
+    background: var(--text-primary);
+    color: var(--background);
+  }
+  100% {
+    background: transparent;
+    color: var(--text-primary);
+  }
+}
+
+@keyframes fadeInBadge {
+  0% {
+    opacity: 0;
+    filter: blur(4px);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0px);
+  }
+}
+
+@media (max-width: 900px) {
+  .inner {
+    grid-template-columns: 1fr;
+  }
+}
